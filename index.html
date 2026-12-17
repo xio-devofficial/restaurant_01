@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ambra — Modern Fire Dining | Halden Quarter</title>
+  <meta name="description" content="Ambra is a modern fine-dining restaurant where open-fire cooking meets forgotten culinary traditions. Tasting menus, à la carte and a private cellar in Halden Quarter. Reserve your table.">
+  <meta name="theme-color" content="#12100e">
+  <meta property="og:type" content="restaurant">
+  <meta property="og:title" content="Ambra — Where fire meets memory">
+  <meta property="og:description" content="Modern upscale dining shaped by open fire and inherited technique. Reserve a table at Ambra.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=75">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2312100e'/%3E%3Cpath d='M16 6 7 26h4l1.6-4h6.8l1.6 4h4L16 6Zm-1.9 12.6L16 13.6l1.9 5h-3.8Z' fill='%23c08a4b'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Ambra",
+    "description": "Modern upscale dining blending contemporary cuisine with traditional culinary influences. A fictional restaurant created for a design portfolio.",
+    "servesCuisine": ["Contemporary", "Open-fire"],
+    "priceRange": "$$$$",
+    "telephone": "+1 555 010 0142",
+    "email": "hello@ambra.example",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "14 Cinder Row, Halden Quarter",
+      "addressLocality": "Fairhaven",
+      "postalCode": "00000",
+      "addressCountry": "US"
+    },
+    "openingHours": ["Tu-Th 17:30-22:00", "Fr-Sa 17:30-23:00", "Su 12:30-21:00"]
+  }
+  </script>
+</head>
+<body>
+
+<!-- SVG icon sprite -->
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="halfStar" x1="0" x2="1" y1="0" y2="0"><stop offset="50%" stop-color="currentColor"/><stop offset="50%" stop-color="currentColor" stop-opacity="0.25"/></linearGradient>
+  </defs>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2.8 2.7 5.9 6.4.7-4.8 4.3 1.4 6.3L12 16.8 6.3 20l1.4-6.3L2.9 9.4l6.4-.7L12 2.8Z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-5.5-5.5L19 12l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M5 15H4V4h11v1" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></symbol>
+</svg>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="page-curtain" aria-hidden="true">
+  <div class="page-curtain__brand">
+    <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 5 28h4.2l2-4.8h9.6l2 4.8H27L16 4Zm-3.1 15.4L16 11.9l3.1 7.5h-6.2Z" fill="currentColor"/></svg>
+    <span>Ambra</span>
+  </div>
+</div>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============ NAVIGATION ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="nav">
+    <a class="logo" href="#home" aria-label="Ambra — home">
+      <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 5 28h4.2l2-4.8h9.6l2 4.8H27L16 4Zm-3.1 15.4L16 11.9l3.1 7.5h-6.2Z" fill="currentColor"/></svg>
+      <span class="logo__word">Ambra</span>
+    </a>
+
+    <nav class="nav__links" id="primaryNav" aria-label="Primary">
+      <ul class="nav__list">
+        <li><a href="#home" data-nav="home">Home</a></li>
+        <li><a href="#story" data-nav="story">Our Story</a></li>
+        <li><a href="#menu" data-nav="menu">Menu</a></li>
+        <li><a href="#experience" data-nav="experience">Experience</a></li>
+        <li><a href="#contact" data-nav="contact">Contact</a></li>
+      </ul>
+      <span class="nav__indicator" aria-hidden="true"></span>
+    </nav>
+
+    <a class="btn btn--outline nav__cta" href="#reserve"><span>Reservation</span></a>
+
+    <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span>
+    </button>
+  </div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <nav aria-label="Mobile">
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#story">Our Story</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="mobile-menu__foot">
+    <a class="btn btn--solid" href="#reserve"><span>Reserve a Table</span></a>
+    <p>14 Cinder Row, Halden Quarter<br>Tuesday – Sunday from 17:30</p>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home" aria-labelledby="heroTitle">
+    <div class="hero__media media" data-parallax="0.16">
+      <img src="assets/hero.jpg" width="1920" height="1280" alt="A plated course served at Ambra on a dark wooden table" fetchpriority="high" decoding="async">
+    </div>
+    <div class="hero__shade" aria-hidden="true"></div>
+
+    <div class="container hero__inner">
+      <div class="hero__top-row">
+        <p class="eyebrow hero__eyebrow"><span class="line"></span>Modern fire dining &middot; Halden Quarter</p>
+        <p class="hero__service" id="heroService"><span class="status-dot" aria-hidden="true"></span><span>Tue – Sun &middot; Evening Hearth</span></p>
+      </div>
+      <h1 class="hero__title" id="heroTitle">
+        <span class="mask"><span class="mask__inner">Where fire</span></span>
+        <span class="mask"><span class="mask__inner"><em>meets</em> memory.</span></span>
+      </h1>
+      <p class="hero__copy">Open-flame cooking, inherited technique and a table set for the long evening. Every course at Ambra is a conversation between what we remember and what we dare.</p>
+      <div class="hero__cta">
+        <a class="btn btn--solid" href="#reserve"><span>Reserve a Table</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn--ghost" href="#menu"><span>Explore Our Menu</span></a>
+      </div>
+    </div>
+
+    <div class="hero__meta" aria-hidden="true">
+      <span>Est. 2014</span>
+      <span class="hero__scroll">Scroll</span>
+    </div>
+  </section>
+
+  <!-- ============ INTRODUCTION ============ -->
+  <section class="section section--light story" id="story" aria-labelledby="storyTitle">
+    <div class="container story__grid">
+      <div class="story__images">
+        <figure class="media reveal-img story__img-a">
+          <img src="assets/story-hearth.jpg" width="1000" height="1250" alt="The Ambra dining room lit by candlelight and open hearth" decoding="async">
+        </figure>
+        <figure class="media reveal-img story__img-b" data-delay="150" data-parallax="-0.06">
+          <img src="assets/story-plating.jpg" width="700" height="880" alt="A chef finishing a dish with tweezers at the pass" decoding="async">
+        </figure>
+        <p class="story__stamp" aria-hidden="true">Since<br><strong>2014</strong></p>
+      </div>
+
+      <div class="story__text">
+        <p class="eyebrow reveal"><span class="line"></span>Our Story</p>
+        <h2 class="display reveal" id="storyTitle">A kitchen built around <em>one</em> fire.</h2>
+        <p class="lead reveal">Ambra began with a cast-iron hearth, a grandmother's recipe book and a stubborn belief that the oldest methods still taste the most alive.</p>
+        <p class="reveal">We cook with charcoal, smoke and time. Our fishermen, farmers and foragers are within a day's drive, and our pantry is built on preservation — ferments, cures, vinegars and ash-aged butters that carry the seasons from one table to the next.</p>
+        <p class="reveal">Dining here is unhurried by design. Come for an evening of eight courses or a single plate at the bar; either way, you are our guest for the night.</p>
+        <a class="link-arrow reveal" href="#experience"><span>Discover the restaurant</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SIGNATURE DISHES ============ -->
+  <section class="section section--dark signature" id="signature" aria-labelledby="sigTitle">
+    <div class="container">
+      <header class="section-head section-head--split">
+        <div>
+          <p class="eyebrow reveal"><span class="line"></span>Signature Dishes</p>
+          <h2 class="display reveal" id="sigTitle">Four plates we <em>cannot</em> take off the menu.</h2>
+        </div>
+        <p class="reveal">Select any plate to inspect provenance, preparation over white-oak embers and the sommelier's cellar pairing.</p>
+      </header>
+
+      <div class="dishes">
+        <article class="dish reveal">
+          <div class="dish__media media">
+            <img src="assets/dish-ribeye.jpg" width="1200" height="900" alt="Charred ribeye with bone marrow jus" decoding="async">
+            <span class="dish__badge">40-Day Dry Aged</span>
+          </div>
+          <div class="dish__body">
+            <span class="dish__num">01</span>
+            <h3>Hearth-Charred Ribeye</h3>
+            <span class="dish__price">$74</span>
+            <p>Forty-day dry-aged beef, smoked marrow jus, pickled shallot and burnt-leek ash.</p>
+            <div class="dish__foot">
+              <span class="dish__pairing">Pairing: 2019 Côte-Rôtie</span>
+              <button class="dish__trigger" type="button" data-dish="ribeye"><span>Chef's note</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish reveal" data-delay="80">
+          <div class="dish__media media">
+            <img src="assets/dish-tagliatelle.jpg" width="1200" height="900" alt="Hand-cut saffron tagliatelle with wild mushrooms" decoding="async">
+            <span class="dish__badge">Hand-Cut Daily</span>
+          </div>
+          <div class="dish__body">
+            <span class="dish__num">02</span>
+            <h3>Saffron Tagliatelle</h3>
+            <span class="dish__price">$38</span>
+            <p>Hand-cut egg pasta, brown butter, wild mushrooms and aged Parmigiano.</p>
+            <div class="dish__foot">
+              <span class="dish__pairing">Pairing: 2021 Jura Savagnin</span>
+              <button class="dish__trigger" type="button" data-dish="tagliatelle"><span>Chef's note</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish reveal">
+          <div class="dish__media media">
+            <img src="assets/dish-seabass.jpg" width="1200" height="900" alt="Miso-glazed sea bass over charcoal" decoding="async">
+            <span class="dish__badge">Line-Caught</span>
+          </div>
+          <div class="dish__body">
+            <span class="dish__num">03</span>
+            <h3>Miso-Glazed Sea Bass</h3>
+            <span class="dish__price">$58</span>
+            <p>Line-caught bass lacquered over coals, fennel pollen, citrus beurre blanc.</p>
+            <div class="dish__foot">
+              <span class="dish__pairing">Pairing: 2022 Chablis 1er Cru</span>
+              <button class="dish__trigger" type="button" data-dish="seabass"><span>Chef's note</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish reveal" data-delay="80">
+          <div class="dish__media media">
+            <img src="assets/dish-torte.jpg" width="1200" height="900" alt="Smoked chocolate torte with salted caramel" decoding="async">
+            <span class="dish__badge">Hay-Smoked</span>
+          </div>
+          <div class="dish__body">
+            <span class="dish__num">04</span>
+            <h3>Smoked Chocolate Torte</h3>
+            <span class="dish__price">$19</span>
+            <p>Dark chocolate, hay-smoked cream, salted caramel and toasted hazelnut.</p>
+            <div class="dish__foot">
+              <span class="dish__pairing">Pairing: 10-Yr Tawny Port</span>
+              <button class="dish__trigger" type="button" data-dish="torte"><span>Chef's note</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MENU PREVIEW ============ -->
+  <section class="section section--light menu" id="menu" aria-labelledby="menuTitle">
+    <div class="container menu__grid">
+      <div class="menu__intro">
+        <p class="eyebrow reveal"><span class="line"></span>The Menu</p>
+        <h2 class="display reveal" id="menuTitle">Seasonal, <em>fire-led</em>, always changing.</h2>
+        <p class="reveal">Explore tonight's à la carte or our eight-course tasting progression shaped around wood-fired preservation and coastal harvests.</p>
+
+        <div class="tabs reveal" role="tablist" aria-label="Menu categories">
+          <button class="tab is-active" role="tab" id="tab-tasting" aria-selected="true" aria-controls="panel-tasting" type="button">Tasting Menu</button>
+          <button class="tab" role="tab" id="tab-starters" aria-selected="false" aria-controls="panel-starters" tabindex="-1" type="button">Starters</button>
+          <button class="tab" role="tab" id="tab-mains" aria-selected="false" aria-controls="panel-mains" tabindex="-1" type="button">Main Courses</button>
+          <button class="tab" role="tab" id="tab-desserts" aria-selected="false" aria-controls="panel-desserts" tabindex="-1" type="button">Desserts</button>
+          <button class="tab" role="tab" id="tab-beverages" aria-selected="false" aria-controls="panel-beverages" tabindex="-1" type="button">Beverages</button>
+        </div>
+
+        <figure class="menu__aside media reveal-img">
+          <img src="assets/exp-bar.jpg" width="1200" height="750" alt="Smoked amber cocktail served on oak at Ambra" decoding="async">
+        </figure>
+      </div>
+
+      <div class="menu__right reveal">
+        <div class="menu__controls" id="menuFilters" aria-label="Dietary filter">
+          <span class="menu__filter-label">Dietary</span>
+          <div class="filter-chips" role="group" aria-label="Filter menu dishes by dietary preference">
+            <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">All Plates</button>
+            <button class="chip" type="button" data-filter="v" aria-pressed="false">Vegetarian (V)</button>
+            <button class="chip" type="button" data-filter="gf" aria-pressed="false">Gluten-Free (GF)</button>
+          </div>
+        </div>
+
+        <div class="menu__panels">
+          <div class="panel is-active" role="tabpanel" id="panel-tasting" aria-labelledby="tab-tasting" tabindex="0">
+            <div class="tasting-banner">
+              <div>
+                <span class="tasting-banner__kicker">Eight-Course Autumn Hearth</span>
+                <h3>$165 per guest</h3>
+              </div>
+              <p>Cellar Wine Pairing +$95 &middot; Botanical Zero-Proof Pairing +$55</p>
+            </div>
+            <ol class="tasting-list">
+              <li><span class="course-num">I</span><div><h3>Charred Sourdough &amp; Ash Butter</h3><p>Wild garlic oil, smoked sea salt.</p></div></li>
+              <li><span class="course-num">II</span><div><h3>Hand-Dived Scallop Crudo</h3><p>Green apple, cultured cream, dill.</p></div></li>
+              <li><span class="course-num">III</span><div><h3>Ember-Roasted Beetroot</h3><p>Whipped goat curd, blackberry vinegar, rye.</p></div></li>
+              <li><span class="course-num">IV</span><div><h3>Saffron Tagliatelle</h3><p>Foraged chanterelles, hazelnut brown butter.</p></div></li>
+              <li><span class="course-num">V</span><div><h3>Miso-Glazed Sea Bass</h3><p>Fennel pollen, charred chicory, citrus beurre blanc.</p></div></li>
+              <li><span class="course-num">VI</span><div><h3>40-Day Hearth Ribeye</h3><p>Smoked marrow jus, burnt-leek ash, pickled shallot.</p></div></li>
+              <li><span class="course-num">VII</span><div><h3>Aged Farmhouse Comté</h3><p>Quince paste, warm buckwheat honey.</p></div></li>
+              <li><span class="course-num">VIII</span><div><h3>Smoked Chocolate Torte</h3><p>Hay-smoked cream, toasted hazelnut, sea salt.</p></div></li>
+            </ol>
+          </div>
+
+          <div class="panel" role="tabpanel" id="panel-starters" aria-labelledby="tab-starters" tabindex="0" hidden>
+            <ul class="menu-list">
+              <li data-diet="v gf"><div class="menu-row"><h3>Ember-Roasted Beetroot</h3><span class="diet-tags"><abbr title="Vegetarian">V</abbr><abbr title="Gluten-Free">GF</abbr></span><span class="leader"></span><span class="price">$18</span></div><p>Whipped goat curd, blackberry vinegar, toasted rye crumb (GF without crumb).</p></li>
+              <li data-diet="gf"><div class="menu-row"><h3>Scallop Crudo</h3><span class="diet-tags"><abbr title="Gluten-Free">GF</abbr></span><span class="leader"></span><span class="price">$26</span></div><p>Hand-dived scallop, green apple, cultured cream, dill oil.</p></li>
+              <li data-diet="v"><div class="menu-row"><h3>Charcoal Flatbread</h3><span class="diet-tags"><abbr title="Vegetarian">V</abbr></span><span class="leader"></span><span class="price">$14</span></div><p>Ash-aged butter, smoked sea salt, wild garlic.</p></li>
+              <li data-diet=""><div class="menu-row"><h3>Duck Liver Parfait</h3><span class="leader"></span><span class="price">$22</span></div><p>Spiced plum, brioche toast, pickled walnut.</p></li>
+            </ul>
+          </div>
+
+          <div class="panel" role="tabpanel" id="panel-mains" aria-labelledby="tab-mains" tabindex="0" hidden>
+            <ul class="menu-list">
+              <li data-diet="gf"><div class="menu-row"><h3>Hearth-Charred Ribeye</h3><span class="diet-tags"><abbr title="Gluten-Free">GF</abbr></span><span class="leader"></span><span class="price">$74</span></div><p>Forty-day dry-aged beef, smoked marrow jus, burnt-leek ash.</p></li>
+              <li data-diet="gf"><div class="menu-row"><h3>Miso-Glazed Sea Bass</h3><span class="diet-tags"><abbr title="Gluten-Free">GF</abbr></span><span class="leader"></span><span class="price">$58</span></div><p>Fennel pollen, citrus beurre blanc, charred greens.</p></li>
+              <li data-diet="v"><div class="menu-row"><h3>Saffron Tagliatelle</h3><span class="diet-tags"><abbr title="Vegetarian">V</abbr></span><span class="leader"></span><span class="price">$38</span></div><p>Brown butter, wild mushrooms, aged Parmigiano.</p></li>
+              <li data-diet="gf"><div class="menu-row"><h3>Fire-Roasted Heritage Chicken</h3><span class="diet-tags"><abbr title="Gluten-Free">GF</abbr></span><span class="leader"></span><span class="price">$46</span></div><p>Preserved lemon, thyme jus, confit potato.</p></li>
+            </ul>
+          </div>
+
+          <div class="panel" role="tabpanel" id="panel-desserts" aria-labelledby="tab-desserts" tabindex="0" hidden>
+            <ul class="menu-list">
+              <li data-diet="v"><div class="menu-row"><h3>Smoked Chocolate Torte</h3><span class="diet-tags"><abbr title="Vegetarian">V</abbr></span><span class="leader"></span><span class="price">$19</span></div><p>Hay-smoked cream, salted caramel, toasted hazelnut.</p></li>
+              <li data-diet="v"><div class="menu-row"><h3>Burnt Honey Custard</h3><span class="diet-tags"><abbr title="Vegetarian">V</abbr></span><span class="leader"></span><span class="price">$16</span></div><p>Bee pollen, poached pear, oat shortbread.</p></li>
+              <li data-diet="v gf"><div class="menu-row"><h3>Blood Orange Sorbet</h3><span class="diet-tags"><abbr title="Vegetarian">V</abbr><abbr title="Gluten-Free">GF</abbr></span><span class="leader"></span><span class="price">$13</span></div><p>Olive oil, black pepper, candied peel.</p></li>
+              <li data-diet="v"><div class="menu-row"><h3>Farmhouse Cheese Selection</h3><span class="diet-tags"><abbr title="Vegetarian">V</abbr></span><span class="leader"></span><span class="price">$21</span></div><p>Three regional cheeses, quince paste, seeded crackers.</p></li>
+            </ul>
+          </div>
+
+          <div class="panel" role="tabpanel" id="panel-beverages" aria-labelledby="tab-beverages" tabindex="0" hidden>
+            <ul class="menu-list">
+              <li data-diet="v gf"><div class="menu-row"><h3>Smoked Old Fashioned</h3><span class="diet-tags"><abbr title="Gluten-Free">GF</abbr></span><span class="leader"></span><span class="price">$20</span></div><p>Oak-aged bourbon, demerara, orange bitters, applewood smoke.</p></li>
+              <li data-diet="v gf"><div class="menu-row"><h3>Ambra Spritz</h3><span class="diet-tags"><abbr title="Gluten-Free">GF</abbr></span><span class="leader"></span><span class="price">$17</span></div><p>Amber aperitif, dry sparkling wine, grapefruit, thyme.</p></li>
+              <li data-diet="v gf"><div class="menu-row"><h3>Cellar Wine Pairing</h3><span class="diet-tags"><abbr title="Gluten-Free">GF</abbr></span><span class="leader"></span><span class="price">$95</span></div><p>Eight pours chosen by our sommelier to follow the tasting menu.</p></li>
+              <li data-diet="v gf"><div class="menu-row"><h3>Orchard Zero</h3><span class="diet-tags"><abbr title="Vegetarian">V</abbr><abbr title="Gluten-Free">GF</abbr></span><span class="leader"></span><span class="price">$12</span></div><p>Cold-pressed pear, verjus, ginger, sparkling tonic.</p></li>
+            </ul>
+          </div>
+          <p class="menu__empty" id="menuEmpty" hidden>No dishes in this category match the selected dietary filter.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section class="section section--dark2 experience" id="experience" aria-labelledby="expTitle">
+    <div class="container">
+      <header class="section-head section-head--split">
+        <div>
+          <p class="eyebrow reveal"><span class="line"></span>The Experience</p>
+          <h2 class="display reveal" id="expTitle">An evening that <em>unfolds</em> slowly.</h2>
+        </div>
+        <p class="reveal">Low light, long tables, the soft crackle of the hearth. Ambra is designed so that time loosens its grip between the first course and the last.</p>
+      </header>
+
+      <div class="exp-grid">
+        <figure class="exp exp--a media reveal-img">
+          <img src="assets/exp-room.jpg" width="1400" height="900" alt="The warm, timber-lined interior of Ambra" decoding="async">
+          <figcaption><span>01</span><h3>The Room</h3><p>Reclaimed oak, hand-glazed ceramics and a hearth you can hear.</p></figcaption>
+        </figure>
+
+        <figure class="exp exp--b media reveal-img" data-delay="80">
+          <img src="assets/exp-table.jpg" width="1200" height="900" alt="Guests dining at candlelit tables" decoding="async">
+          <figcaption><span>02</span><h3>The Table</h3><p>Courses paced to conversation, never to the clock.</p></figcaption>
+        </figure>
+
+        <figure class="exp exp--c media reveal-img">
+          <img src="assets/exp-kitchen.jpg" width="1000" height="1000" alt="Chefs at work over open flames in the kitchen" decoding="async">
+          <figcaption><span>03</span><h3>The Craft</h3><p>An open kitchen where every flame and plate is in view.</p></figcaption>
+        </figure>
+
+        <figure class="exp exp--d media reveal-img" data-delay="80">
+          <img src="assets/exp-bar.jpg" width="1200" height="800" alt="The Ambra bar and smoked cocktail service in the evening" decoding="async">
+          <figcaption><span>04</span><h3>The Welcome</h3><p>A bar for the first drink and a team who remembers your name.</p></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CHEF ============ -->
+  <section class="section section--dark chef" id="chef" aria-labelledby="chefTitle">
+    <div class="container chef__grid">
+      <div class="chef__portrait">
+        <figure class="media reveal-img">
+          <img src="assets/chef.jpg" width="1000" height="1250" alt="Portrait of Executive Chef Elias Marren in the Ambra kitchen" decoding="async">
+        </figure>
+        <span class="chef__frame" aria-hidden="true"></span>
+      </div>
+
+      <div class="chef__text">
+        <p class="eyebrow reveal"><span class="line"></span>The Chef</p>
+        <h2 class="display reveal" id="chefTitle">Elias Marren</h2>
+        <p class="chef__title reveal">Executive Chef &amp; Co-founder</p>
+        <p class="lead reveal">Trained in Lyon and Kyoto, Elias spent a decade cooking for others before returning home to build a kitchen with a single hearth at its centre.</p>
+        <p class="reveal">He worked under two three-star chefs before opening Ambra in 2014, and has since earned a Michelin Guide recommendation and a James Beard semifinalist nomination for Emerging Chef.</p>
+        <blockquote class="chef__quote reveal">
+          <p>“Fire is the oldest technique we have. My work is to listen to it, then get out of its way.”</p>
+        </blockquote>
+        <ul class="chef__stats reveal">
+          <li><strong data-count="12">12</strong><span>Years at the hearth</span></li>
+          <li><strong data-count="40" data-suffix="+">40+</strong><span>Local producers</span></li>
+          <li><strong data-count="2">2</strong><span>Culinary awards</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="section section--sand testimonials" id="testimonials" aria-labelledby="testTitle">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow reveal"><span class="line"></span>Kind Words</p>
+        <h2 class="display reveal" id="testTitle">What our guests <em>remember.</em></h2>
+      </header>
+
+      <div class="quotes">
+        <figure class="quote reveal">
+          <div class="stars" role="img" aria-label="Rated 5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+          <blockquote><p>The ribeye alone was worth the trip. Service was quietly perfect, and we left three hours later feeling like the evening had only just begun.</p></blockquote>
+          <figcaption><strong>Charlotte Devereux</strong><span>Anniversary dinner, October</span></figcaption>
+        </figure>
+
+        <figure class="quote reveal" data-delay="80">
+          <div class="stars" role="img" aria-label="Rated 5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></div>
+          <blockquote><p>Rare to find a tasting menu this confident and this warm. The wine pairing was a quiet masterclass in itself.</p></blockquote>
+          <figcaption><strong>Marcus Odell</strong><span>Tasting menu, November</span></figcaption>
+        </figure>
+
+        <figure class="quote reveal" data-delay="160">
+          <div class="stars" role="img" aria-label="Rated 4.5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg class="half"><use href="#i-star"/></svg></div>
+          <blockquote><p>The sea bass and the chocolate torte were the two best plates I ate all year. The room is gorgeous and genuinely unhurried.</p></blockquote>
+          <figcaption><strong>Priya Nandakumar</strong><span>Birthday dinner, September</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RESERVATION ============ -->
+  <section class="section reserve" id="reserve" aria-labelledby="resTitle">
+    <div class="reserve__bg media" aria-hidden="true">
+      <img src="assets/reserve-bg.jpg" width="1600" height="1000" alt="" decoding="async">
+    </div>
+    <div class="reserve__shade" aria-hidden="true"></div>
+
+    <div class="container reserve__grid">
+      <div class="reserve__text">
+        <p class="eyebrow reveal"><span class="line"></span>Reservations</p>
+        <h2 class="display reveal" id="resTitle">Save your <em>place</em> at the fire.</h2>
+        <p class="reveal">Tables are released thirty days ahead. For parties of nine or more, or private cellar dining, please call us directly.</p>
+        <p class="reserve__live reveal" id="reserveServiceStatus"></p>
+        <p class="reserve__note reveal">Portfolio demo: this form validates your input in the browser only. No reservation is sent or stored.</p>
+      </div>
+
+      <div class="reserve__card reveal" data-delay="120">
+        <form class="form" id="reservationForm" novalidate>
+          <div class="quick-dates" id="quickDates" aria-label="Suggested dates"></div>
+
+          <div class="form__row">
+            <div class="field">
+              <label for="resDate">Date</label>
+              <input type="date" id="resDate" name="date" required aria-describedby="err-date">
+              <span class="field__error" id="err-date" role="alert"></span>
+            </div>
+            <div class="field">
+              <label for="resTime">Time</label>
+              <select id="resTime" name="time" required aria-describedby="err-time">
+                <option value="">Select a time</option>
+              </select>
+              <span class="field__error" id="err-time" role="alert"></span>
+            </div>
+          </div>
+
+          <div class="form__row">
+            <div class="field">
+              <label for="resGuests">Guests</label>
+              <select id="resGuests" name="guests" required aria-describedby="err-guests">
+                <option value="">Number of guests</option>
+                <option value="1">1 guest</option>
+                <option value="2">2 guests</option>
+                <option value="3">3 guests</option>
+                <option value="4">4 guests</option>
+                <option value="5">5 guests</option>
+                <option value="6">6 guests</option>
+                <option value="7">7 guests</option>
+                <option value="8">8 guests</option>
+              </select>
+              <span class="field__error" id="err-guests" role="alert"></span>
+            </div>
+            <div class="field">
+              <label for="resSeating">Seating</label>
+              <select id="resSeating" name="seating">
+                <option value="Main Dining Room">Main Dining Room</option>
+                <option value="Chef's Hearth Counter">Chef's Hearth Counter</option>
+                <option value="Private Cellar Alcove">Private Cellar Alcove</option>
+              </select>
+              <span class="field__error" aria-hidden="true"></span>
+            </div>
+          </div>
+
+          <div class="form__row">
+            <div class="field">
+              <label for="resName">Full name</label>
+              <input type="text" id="resName" name="name" autocomplete="name" placeholder="Your name" required aria-describedby="err-name">
+              <span class="field__error" id="err-name" role="alert"></span>
+            </div>
+
+            <div class="field">
+              <label for="resEmail">Email</label>
+              <input type="email" id="resEmail" name="email" autocomplete="email" placeholder="you@example.com" required aria-describedby="err-email">
+              <span class="field__error" id="err-email" role="alert"></span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="resNotes">Occasion or dietary notes <span class="field__opt">(optional)</span></label>
+            <input type="text" id="resNotes" name="notes" placeholder="e.g. Anniversary, vegetarian tasting, allergies" maxlength="140">
+          </div>
+
+          <button class="btn btn--solid btn--block" type="submit"><span>Request Reservation</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        </form>
+
+        <div class="confirm" id="confirmation" hidden tabindex="-1">
+          <svg class="confirm__tick" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m14 25 7 7 13-15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>
+          <p class="confirm__ref">Reference <strong id="confRef">AMB-2041</strong></p>
+          <h3>Thank you, <span id="confName">guest</span>.</h3>
+          <p>Your request is ready, subject to confirmation.</p>
+          <dl class="confirm__details">
+            <div><dt>Date</dt><dd id="confDate"></dd></div>
+            <div><dt>Time</dt><dd id="confTime"></dd></div>
+            <div><dt>Guests</dt><dd id="confGuests"></dd></div>
+            <div><dt>Seating</dt><dd id="confSeating"></dd></div>
+            <div><dt>Email</dt><dd id="confEmail"></dd></div>
+            <div id="confNotesWrap" hidden><dt>Notes</dt><dd id="confNotes"></dd></div>
+          </dl>
+          <p class="confirm__demo">This is a front-end demonstration. Nothing was sent to a restaurant, and no data was saved.</p>
+          <div class="confirm__actions">
+            <button class="btn btn--outline" id="copySummary" type="button"><svg aria-hidden="true"><use href="#i-copy"/></svg><span>Copy summary</span></button>
+            <button class="btn btn--outline" id="resetForm" type="button"><span>Make another request</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LOCATION & CONTACT ============ -->
+  <section class="section section--light contact" id="contact" aria-labelledby="contactTitle">
+    <div class="container contact__grid">
+      <div class="contact__info">
+        <p class="eyebrow reveal"><span class="line"></span>Find Us</p>
+        <h2 class="display reveal" id="contactTitle">Come in from <em>the cold.</em></h2>
+
+        <div class="contact__addr-wrap reveal">
+          <address class="contact__address">
+            Ambra<br>14 Cinder Row, Halden Quarter<br>Fairhaven, 00000
+          </address>
+          <button class="copy-btn" id="copyAddress" type="button">
+            <svg aria-hidden="true"><use href="#i-copy"/></svg>
+            <span>Copy address</span>
+          </button>
+        </div>
+
+        <div class="contact__cols reveal">
+          <div>
+            <h3>Opening hours</h3>
+            <table class="hours">
+              <tbody>
+                <tr><th scope="row">Mon</th><td>Closed</td></tr>
+                <tr><th scope="row">Tue – Thu</th><td>17:30 – 22:00</td></tr>
+                <tr><th scope="row">Fri – Sat</th><td>17:30 – 23:00</td></tr>
+                <tr><th scope="row">Sun</th><td>12:30 – 21:00</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3>Reach us</h3>
+            <p><a href="tel:+15550100142">+1 (555) 010-0142</a><br><a href="mailto:hello@ambra.example">hello@ambra.example</a></p>
+            <p class="small">Placeholder details for a fictional restaurant.</p>
+            <ul class="social" aria-label="Social media">
+              <li><a href="#" data-social="Instagram" aria-label="Ambra on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a></li>
+              <li><a href="#" data-social="Facebook" aria-label="Ambra on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-8h2.7l.5-3.2h-3.2V7.9c0-.9.4-1.7 1.8-1.7h1.5V3.4c-.3 0-1.3-.2-2.4-.2-2.5 0-4.1 1.5-4.1 4.2v2.4H7.5V13h2.8v8h3.2Z"/></svg></a></li>
+              <li><a href="#" data-social="X" aria-label="Ambra on X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 4h4.2l4.1 5.6L17.2 4H20l-6.4 7.4L20.4 20h-4.2l-4.4-6-5.2 6H3.8l7-8L4 4Zm3.1 1.3 9.3 13.4h1.5L8.6 5.3H7.1Z"/></svg></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <figure class="map reveal-img" aria-label="Interactive illustrated map showing Ambra on Cinder Row">
+        <svg viewBox="0 0 600 640" role="img" aria-labelledby="mapTitle" preserveAspectRatio="xMidYMid slice">
+          <title id="mapTitle">Stylised interactive map: Ambra is located at 14 Cinder Row, Halden Quarter</title>
+          <rect width="600" height="640" fill="#e4dac8"/>
+          <path d="M-20 570 Q 280 540 620 595 L 620 660 L -20 660 Z" fill="#d8cdb9"/>
+          <g fill="none" stroke="#f3ede2" stroke-width="14" stroke-linecap="square">
+            <path d="M-20 140 H620"/><path d="M-20 330 H620"/><path d="M-20 520 H620"/>
+            <path d="M120 -20 V660"/><path d="M330 -20 V660"/><path d="M510 -20 V660"/>
+          </g>
+          <g fill="none" stroke="#f3ede2" stroke-width="6">
+            <path d="M-20 235 H620"/><path d="M-20 425 H620"/><path d="M225 -20 V660"/><path d="M420 -20 V660"/>
+          </g>
+          <g fill="#d3c6af">
+            <rect x="140" y="160" width="70" height="55"/><rect x="240" y="160" width="75" height="55"/><rect x="345" y="160" width="60" height="55"/><rect x="435" y="160" width="60" height="55"/>
+            <rect x="140" y="255" width="70" height="55"/><rect x="345" y="255" width="60" height="55"/><rect x="435" y="255" width="60" height="55"/>
+            <rect x="140" y="350" width="70" height="55"/><rect x="240" y="350" width="75" height="55"/><rect x="435" y="350" width="60" height="55"/>
+            <rect x="140" y="445" width="70" height="55"/><rect x="240" y="445" width="75" height="55"/><rect x="345" y="445" width="60" height="55"/><rect x="435" y="445" width="60" height="55"/>
+          </g>
+          <rect x="240" y="255" width="75" height="55" fill="#c08a4b" opacity=".35"/>
+          <text x="48" y="128" font-family="Manrope, sans-serif" font-size="11" letter-spacing="2" fill="#8c8272">CINDER ROW</text>
+          <text x="345" y="482" font-family="Manrope, sans-serif" font-size="10" letter-spacing="2" fill="#8c8272">HARBOUR QUAY</text>
+
+          <!-- Interactive map pins -->
+          <g class="map__landmark is-active" tabindex="0" role="button" aria-label="Ambra Restaurant, 14 Cinder Row" data-pin="ambra" transform="translate(277 282)">
+            <circle class="map__pulse" r="26" fill="#c08a4b" opacity=".28"/>
+            <circle r="16" fill="transparent"/>
+            <circle class="map__dot" r="9" fill="#12100e"/>
+            <circle r="3.5" fill="#c08a4b"/>
+          </g>
+          <text x="277" y="314" text-anchor="middle" font-family="Manrope, sans-serif" font-size="12" font-weight="600" letter-spacing="2" fill="#12100e">AMBRA</text>
+
+          <g class="map__landmark" tabindex="0" role="button" aria-label="Halden Streetcar Stop, 3 min walk" data-pin="tram" transform="translate(120 140)">
+            <circle r="18" fill="transparent"/>
+            <circle class="map__dot" r="7" fill="#f3ede2" stroke="#12100e" stroke-width="2"/>
+          </g>
+          <text x="120" y="118" text-anchor="middle" font-family="Manrope, sans-serif" font-size="10" letter-spacing="1.5" fill="#5e5549">TRAM</text>
+
+          <g class="map__landmark" tabindex="0" role="button" aria-label="Foundry Valet Garage, 1 min walk" data-pin="valet" transform="translate(420 330)">
+            <circle r="18" fill="transparent"/>
+            <circle class="map__dot" r="7" fill="#f3ede2" stroke="#12100e" stroke-width="2"/>
+          </g>
+          <text x="454" y="324" font-family="Manrope, sans-serif" font-size="10" letter-spacing="1.5" fill="#5e5549">VALET</text>
+        </svg>
+
+        <div class="map__info" id="mapInfo">
+          <strong id="mapPinTitle">Ambra &middot; 14 Cinder Row</strong>
+          <span id="mapPinDesc">Main hearth entrance beside the timber archway.</span>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="logo" href="#home" aria-label="Ambra — back to top">
+          <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 5 28h4.2l2-4.8h9.6l2 4.8H27L16 4Zm-3.1 15.4L16 11.9l3.1 7.5h-6.2Z" fill="currentColor"/></svg>
+          <span class="logo__word">Ambra</span>
+        </a>
+        <p>Modern fire dining in the heart of Halden Quarter.</p>
+        <ul class="social" aria-label="Social media">
+          <li><a href="#" data-social="Instagram" aria-label="Ambra on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a></li>
+          <li><a href="#" data-social="Facebook" aria-label="Ambra on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-8h2.7l.5-3.2h-3.2V7.9c0-.9.4-1.7 1.8-1.7h1.5V3.4c-.3 0-1.3-.2-2.4-.2-2.5 0-4.1 1.5-4.1 4.2v2.4H7.5V13h2.8v8h3.2Z"/></svg></a></li>
+          <li><a href="#" data-social="X" aria-label="Ambra on X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 4h4.2l4.1 5.6L17.2 4H20l-6.4 7.4L20.4 20h-4.2l-4.4-6-5.2 6H3.8l7-8L4 4Zm3.1 1.3 9.3 13.4h1.5L8.6 5.3H7.1Z"/></svg></a></li>
+        </ul>
+      </div>
+
+      <nav class="footer__col" aria-label="Footer">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#story">Our Story</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__col">
+        <h3>Visit</h3>
+        <p>14 Cinder Row<br>Halden Quarter<br>Fairhaven, 00000</p>
+        <p><a href="tel:+15550100142">+1 (555) 010-0142</a><br><a href="mailto:hello@ambra.example">hello@ambra.example</a></p>
+      </div>
+
+      <div class="footer__col">
+        <h3>Hours</h3>
+        <p>Tue – Thu&nbsp;&nbsp;17:30 – 22:00<br>Fri – Sat&nbsp;&nbsp;&nbsp;17:30 – 23:00<br>Sunday&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12:30 – 21:00<br>Monday&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Closed</p>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; <span id="year">2026</span> Ambra. A fictional restaurant created for portfolio purposes.</p>
+      <a href="#home" class="footer__top-link">Back to top</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ CHEF'S NOTE MODAL ============ -->
+<div class="modal" id="dishModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+  <div class="modal__backdrop" data-close-modal></div>
+  <div class="modal__dialog" tabindex="-1">
+    <button class="modal__close" type="button" id="closeModal" aria-label="Close dish notes">
+      <svg aria-hidden="true"><use href="#i-close"/></svg>
+    </button>
+    <p class="eyebrow" id="modalEyebrow"><span class="line"></span>Course Detail</p>
+    <h2 class="modal__title" id="modalTitle"></h2>
+    <p class="modal__price" id="modalPrice"></p>
+    <p class="modal__desc" id="modalDesc"></p>
+    <dl class="modal__meta">
+      <div><dt>Provenance &amp; Fire</dt><dd id="modalOrigin"></dd></div>
+      <div><dt>Cellar Pairing</dt><dd id="modalPairing"></dd></div>
+      <div><dt>Dietary</dt><dd id="modalDiet"></dd></div>
+    </dl>
+    <div class="modal__actions">
+      <a class="btn btn--solid" href="#reserve" id="modalReserve"><span>Reserve for this course</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</div>
+
+<!-- ============ TOAST ============ -->
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
